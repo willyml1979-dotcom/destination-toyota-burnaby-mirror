@@ -1,21 +1,10 @@
 {
   "dealership": "Destination Toyota Burnaby",
-  "generated_at": "2026-12-10T20:10:42",
-  "vehicle_count": 394,
+  "generated_at": "2026-12-10T21:13:22",
+  "vehicle_count": 408,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "2011 Acura MDX Tech Pack - Local, One Owner, Loaded, Great Shape!",
-      "vin": "2HNYD2H63BH002829",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/1aed39a25e94.html",
-      "year": 2011,
-      "make": "Acura",
-      "model": "MDX",
-      "condition": "used",
-      "price": 14498.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "2015 Acura MDX Navi AWD - Loaded, Well Maintained, Good Shape!",
       "vin": "5FRYD4H40FB501632",
@@ -24,7 +13,7 @@
       "make": "Acura",
       "model": "MDX",
       "condition": "used",
-      "price": 17498.0,
+      "price": 15498.0,
       "price_currency": "CAD"
     },
     {
@@ -39,36 +28,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Lexus RX Touring, One family owned, Loaded, Taken-care of",
-      "vin": "2T2ZK1BA5FC181569",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/a8fec6cf28a5.html",
+      "name": "2015 Toyota Corolla LE CVT, Local, One owner, Maintained",
+      "vin": "2T1BURHE7FC242963",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/6844d9d15902.html",
       "year": 2015,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "used",
-      "price": 23998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Toyota Corolla S CVT Tech, Local, Fully Equipped, Mint",
-      "vin": "2T1BURHE4GC599566",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/c868fce9ca29.html",
-      "year": 2016,
       "make": "Toyota",
       "model": "Corolla",
       "condition": "used",
-      "price": 16998.0,
+      "price": 14998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Acura MDX Elite 6P - Local, Top of the Line, Great Shape!",
-      "vin": "5FRYD4H04HB506204",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/4893d8240c03.html",
-      "year": 2017,
-      "make": "Acura",
-      "model": "MDX",
+      "name": "2015 Toyota RAV4 Limited w/ Tech - Local, One Owner, No Accidents!",
+      "vin": "2T3DFREV1FW273056",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/fb3698f66d2e.html",
+      "year": 2015,
+      "make": "Toyota",
+      "model": "RAV4",
       "condition": "used",
-      "price": 24498.0,
+      "price": 24998.0,
       "price_currency": "CAD"
     },
     {
@@ -83,6 +61,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2017 Honda CR-V EX AWD, Local, One owner, Low Kms",
+      "vin": "2HKRW2H55HH124197",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/ce655751004d.html",
+      "year": 2017,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 25998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017 Honda Fit LX CVT - Local, One Owner, Well Maintained!",
       "vin": "3HGGK5H52HM101136",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/2917db8c3520.html",
@@ -94,14 +83,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Mazda Mazda3 Sport GT Premium - Local, One Owner, Loaded!",
-      "vin": "JM1BN1M37H1140587",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/60c6d7ace6e1.html",
+      "name": "2017 Mazda Mazda3 Sedan GT Premium - Local, No Accidents, Good Shape!",
+      "vin": "JM1BN1W3XH1152486",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/3f30c0755ee1.html",
       "year": 2017,
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 16998.0,
+      "price": 16498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Nissan Rogue SL Platinum - Local, One Owner, Loaded!",
+      "vin": "5N1AT2MV6HC851884",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/4a94bd13b6ef.html",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 13998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Toyota Corolla XSE CVT - Local, One Owner, Fully Loaded!",
+      "vin": "2T1BURHE6HC944825",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/4b47aa06d2cf.html",
+      "year": 2017,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 17998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Toyota Sienna Limited AWD, Low Kms, No accidents, Loaded",
+      "vin": "5TDDZ3DC2HS163870",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/ec2b86c6934a.html",
+      "year": 2017,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "used",
+      "price": 39998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Toyota Sienna SE Tech 8-Pass, Local, Low Kms, Loaded",
+      "vin": "5TDXZ3DC4HS766851",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/b3c382e0aab1.html",
+      "year": 2017,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "used",
+      "price": 31998.0,
       "price_currency": "CAD"
     },
     {
@@ -123,24 +156,24 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 25998.0,
+      "price": 23498.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Hyundai IONIQ Electric Limited - No Accidents, Loaded, Good Shape!",
-      "vin": "KMHC05LH0JU029970",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/75866959b419.html",
+      "name": "2018 Honda Odyssey Touring Auto - No Accidents, Fully Loaded!",
+      "vin": "5FNRL6H88JB506545",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/962493a5106b.html",
       "year": 2018,
-      "make": "Hyundai",
-      "model": "IONIQ Electric",
+      "make": "Honda",
+      "model": "Odyssey",
       "condition": "used",
-      "price": 15998.0,
+      "price": 29998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Hyundai Santa Fe Sport Limited",
+      "name": "2018 Hyundai Santa Fe Sport 2.0T Limited AWD - Loaded, No Accidents, Good Shape!",
       "vin": "5NMZUDLA0JH068436",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/d94f85985f01.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/50b83c2ebe46.html",
       "year": 2018,
       "make": "Hyundai",
       "model": "Santa Fe",
@@ -149,14 +182,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Nissan Murano SL AWD, Local, No accidents, Loaded",
-      "vin": "5N1AZ2MH7JN173021",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/e2378b115a04.html",
+      "name": "2018 Subaru Forester Touring, Local, One owner, Low Kms",
+      "vin": "JF2SJEJC1JH524676",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/6bb030581504.html",
       "year": 2018,
-      "make": "Nissan",
-      "model": "Murano",
+      "make": "Subaru",
+      "model": "Forester",
       "condition": "used",
-      "price": 21998.0,
+      "price": 22998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Subaru Forester Limited",
+      "vin": "JF2SJEWC5JH559827",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/b1f7bde7e68d.html",
+      "year": 2018,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 19998.0,
       "price_currency": "CAD"
     },
     {
@@ -171,14 +215,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Tesla Model 3 Dual Motor LONG, Local, Low Kms, No accidents",
+      "name": "2018 Tesla Model 3 Dual Motor LONG Range, Local, Low Kms, No accidents",
       "vin": "5YJ3E1EB8JF108724",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/0f65d4c38f95.html",
       "year": 2018,
       "make": "Tesla",
       "model": "Model 3",
       "condition": "used",
-      "price": 29998.0,
+      "price": 26998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Toyota C-HR XLE Premium, Local, Low Kms, Loaded",
+      "vin": "NMTKHMBX2JR062144",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/0fb549e23efe.html",
+      "year": 2018,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "used",
+      "price": 20998.0,
       "price_currency": "CAD"
     },
     {
@@ -193,14 +248,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Volkswagen Tiguan Highline 4MOTION, Local, Low Kms, Loaded",
-      "vin": "3VV4B7AX7JM113623",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/dad3558e4015.html",
+      "name": "2018 Toyota Corolla SE",
+      "vin": "2T1BURHEXJC119988",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/691b25d6d108.html",
       "year": 2018,
-      "make": "Volkswagen",
-      "model": "Tiguan",
+      "make": "Toyota",
+      "model": "Corolla",
       "condition": "used",
-      "price": 23498.0,
+      "price": 15998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Toyota Prius Prime Technology - Local, No Accidents, Great Shape!",
+      "vin": "JTDKARFP4J3082717",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/87a3863a19b3.html",
+      "year": 2018,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "used",
+      "price": 21498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Toyota Yaris Hatchback SE Auto - Local, One Owner, Well Maintained!",
+      "vin": "VNKKTUD38JA088603",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/59122d65e13c.html",
+      "year": 2018,
+      "make": "Toyota",
+      "model": "Yaris Hatchback SE Auto - Local, One Owner, Well Maintained!",
+      "condition": "used",
+      "price": 16498.0,
       "price_currency": "CAD"
     },
     {
@@ -215,14 +292,69 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Acura RDX Platinum Elite, Local, One owner, Fully Equipped",
+      "vin": "5J8TC2H9XKL804442",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/3e4525f7de24.html",
+      "year": 2019,
+      "make": "Acura",
+      "model": "RDX",
+      "condition": "used",
+      "price": 32998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Honda Civic Sedan Touring CVT, Local, One owner, Low Kms",
+      "vin": "2HGFC1F94KH104973",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/2b83909fc1be.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 23998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Honda Odyssey EX-L Navi, Local, One owner, Low Kms",
+      "vin": "5FNRL6H66KB511551",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/b7243d16c1d9.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used",
+      "price": 34998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Mazda CX-3 GS Auto - Local, One Owner, Well Maintained!",
       "vin": "JM1DKDC71K1415711",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/2217fca09269.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/c857762e5713.html",
       "year": 2019,
       "make": "Mazda",
       "model": "CX-3",
       "condition": "used",
-      "price": 17998.0,
+      "price": 16998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Nissan Frontier PRO-4X",
+      "vin": "1N6AD0EV7KN744761",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/7a42128301b1.html",
+      "year": 2019,
+      "make": "Nissan",
+      "model": "Frontier",
+      "condition": "used",
+      "price": 24498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Toyota RAV4 Hybrid Limited",
+      "vin": "2T3DWRFV0KW030976",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/6574d92d3aff.html",
+      "year": 2019,
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "condition": "used",
+      "price": 34998.0,
       "price_currency": "CAD"
     },
     {
@@ -248,14 +380,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Hyundai Tucson Preferred Trend AWD - Local, One Owner, Loaded!",
-      "vin": "KM8J3CA4XLU238803",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/5800ea179fcf.html",
+      "name": "2020 Honda Pilot Black Edition - Local, No Accidents, Top of the Line!",
+      "vin": "5FNYF6H00LB505258",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/f07f3b341793.html",
       "year": 2020,
-      "make": "Hyundai",
-      "model": "Tucson",
+      "make": "Honda",
+      "model": "Pilot",
       "condition": "used",
-      "price": 17498.0,
+      "price": 30998.0,
       "price_currency": "CAD"
     },
     {
@@ -270,17 +402,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Lexus UX F Sport Series 2 - No Accidents, Fully Loaded!",
-      "vin": "JTHR9JBH9L2029431",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/75d93cd3c246.html",
-      "year": 2020,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "used",
-      "price": 31498.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Mazda CX-9 Signature AWD - Local, Top of the Line, Good Shape",
       "vin": "JM3TCBEY1L0401907",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/9c3b3c8e8a4c.html",
@@ -288,7 +409,7 @@
       "make": "Mazda",
       "model": "CX-9",
       "condition": "used",
-      "price": 30498.0,
+      "price": 25998.0,
       "price_currency": "CAD"
     },
     {
@@ -299,18 +420,29 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 31998.0,
+      "price": 29998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota RAV4 LE",
-      "vin": "2T3B1RFV3LC111060",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/7893d451959d.html",
+      "name": "2020 Subaru Forester 2.5i CVT - Local BC Car, Good Shape!",
+      "vin": "JF2SKEDC6LH512275",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/8248d19f179b.html",
+      "year": 2020,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 20498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Toyota C-HR XLE Premium",
+      "vin": "JTNKHMBX8L1084159",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/cc4cc9451263.html",
       "year": 2020,
       "make": "Toyota",
-      "model": "RAV4",
+      "model": "C-HR",
       "condition": "used",
-      "price": 22498.0,
+      "price": 22998.0,
       "price_currency": "CAD"
     },
     {
@@ -325,14 +457,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Hyundai Kona Luxury AWD, Local, No accidents",
-      "vin": "KM8K6CAA6MU749508",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/abe6e67a4b39.html",
+      "name": "2021 Kia Sorento SX AWD - Local, Loaded, Well Maintained!",
+      "vin": "5XYRKDLF8MG061735",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/c1cece28486a.html",
       "year": 2021,
-      "make": "Hyundai",
-      "model": "Kona",
+      "make": "Kia",
+      "model": "Sorento",
       "condition": "used",
-      "price": 20998.0,
+      "price": 31998.0,
       "price_currency": "CAD"
     },
     {
@@ -347,17 +479,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Lexus RX 350 F-Sport Series 3 - Local, Top of the Line!",
-      "vin": "2T2YZMDA7MC289016",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/880ff7c187bd.html",
-      "year": 2021,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "used",
-      "price": 42998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 MINI Countryman Cooper 5-Door ALL4 Premier, Low Kms, No accidents, Loaded",
       "vin": "WMZ43BR0XM3M38097",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/18cfc7766aaa.html",
@@ -365,29 +486,18 @@
       "make": "MINI",
       "model": "Countryman",
       "condition": "used",
-      "price": 27498.0,
+      "price": 23998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Mazda CX-5 Kuro AWD, Local, One owner, Low Kms",
-      "vin": "JM3KFBCM3M0110765",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/c974839c107a.html",
+      "name": "2021 Mazda CX-5 GT Turbo - Local, One Owner, Well Maintained!",
+      "vin": "JM3KFBDY1M0422990",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/217314f89a8b.html",
       "year": 2021,
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 29998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mazda CX-9 GT AWD, Local, No accidents, Loaded",
-      "vin": "JM3TCBDY7M0453061",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/1bbb04c09181.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-9",
-      "condition": "used",
-      "price": 32998.0,
+      "price": 25998.0,
       "price_currency": "CAD"
     },
     {
@@ -398,51 +508,18 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 23498.0,
+      "price": 19998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Qashqai SL AWD, One owner, Low Kms, Loaded",
-      "vin": "JN1BJ1BW5MW450634",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/25454f61016b.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Qashqai",
-      "condition": "used",
-      "price": 18498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Subaru Crosstrek ",
-      "vin": "JF2GTAGC5MH304977",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/7dd17547bb6c.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 24498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Toyota Corolla Hatchback XSE CVT - Local, One Owner, Top of the Line!",
-      "vin": "JTNK4MBE6M3116770",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/bf2d17314e7f.html",
+      "name": "2021 Toyota Highlander Platinum AWD - Local, Top of the Line, One Owner!",
+      "vin": "5TDFZRBH5MS124095",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/a0421227a240.html",
       "year": 2021,
       "make": "Toyota",
-      "model": "Corolla",
+      "model": "Highlander",
       "condition": "used",
-      "price": 24498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Toyota RAV4 Hybrid Limited AWD - Local, Top of the Line, Certified!",
-      "vin": "2T3DWRFV1MW120057",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/8003528867eb.html",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "RAV4 Hybrid",
-      "condition": "used",
-      "price": 34998.0,
+      "price": 41498.0,
       "price_currency": "CAD"
     },
     {
@@ -457,36 +534,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Toyota RAV4 Trail",
-      "vin": "2T3J1RFVXMW206081",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/609508863fbb.html",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 37998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Toyota Tacoma Double Cab TRD Sport - Local, One Owner, Toyota Certified!",
-      "vin": "5TFDZ5BN1MX056779",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/f2fa7f023f9a.html",
+      "name": "2021 Toyota Tacoma Double Cab TRD Sport Premium - Local, One Owner, Fully Loaded!",
+      "vin": "5TFDZ5BN2MX067676",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/1b965755961a.html",
       "year": 2021,
       "make": "Toyota",
       "model": "Tacoma",
       "condition": "used",
-      "price": 44998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 GMC Yukon XL SLE",
-      "vin": "1GKS2FKD8NR279694",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/aca7762bc71d.html",
-      "year": 2022,
-      "make": "GMC",
-      "model": "Yukon XL",
-      "condition": "used",
-      "price": 53998.0,
+      "price": 40998.0,
       "price_currency": "CAD"
     },
     {
@@ -523,25 +578,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Hyundai Venue Ultimate - Local, One Owner, No Accidents, Loaded!",
-      "vin": "KMHRC8A37NU198335",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/2c75406004f7.html",
+      "name": "2022 Mercedes-Benz GLE 450 4MATIC, Local, No accidents, Loaded",
+      "vin": "4JGFB5KB0NA832984",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/83a006244891.html",
       "year": 2022,
-      "make": "Hyundai",
-      "model": "Venue",
+      "make": "Mercedes-Benz",
+      "model": "GLE",
       "condition": "used",
-      "price": 20498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Mazda CX-3 GS FWD - Local, No Accidents, Great Shape!",
-      "vin": "JM1DKDC70N1603303",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/a5954c828a6c.html",
-      "year": 2022,
-      "make": "Mazda",
-      "model": "CX-3",
-      "condition": "used",
-      "price": 23998.0,
+      "price": 56998.0,
       "price_currency": "CAD"
     },
     {
@@ -578,14 +622,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Toyota RAV4 LE AWD - Local, Well Maintained, Certified!",
-      "vin": "2T3B1RFV7NW273680",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/ae240ec7b8f2.html",
+      "name": "2022 Toyota Corolla LE Upgrade CVT - Local, One Owner, No Accidents!",
+      "vin": "5YFBPMBE3NP340731",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/78d79945d5cd.html",
       "year": 2022,
       "make": "Toyota",
-      "model": "RAV4",
+      "model": "Corolla",
       "condition": "used",
-      "price": 28998.0,
+      "price": 18998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Toyota Highlander XLE AWD - Local, No Accidents, Well Maintained!",
+      "vin": "5TDGZRBH6NS586199",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/6f653146009d.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "Highlander",
+      "condition": "used",
+      "price": 40998.0,
       "price_currency": "CAD"
     },
     {
@@ -600,47 +655,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Toyota Tacoma Double Cab Dbl Cab SR, Local, Great shape",
-      "vin": "3TYDZ5BN2NT012205",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/40451cfc5158.html",
-      "year": 2022,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "used",
-      "price": 40498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Toyota Venza Sedan Limited AWD - Local, One Owner, Top of the Line!",
-      "vin": "JTEAAAAH1NJ098447",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/bb6addedb03c.html",
-      "year": 2022,
-      "make": "Toyota",
-      "model": "Venza",
-      "condition": "used",
-      "price": 28998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Volkswagen Tiguan Comfort 4MOTION, Local, Low Kms, Accessories",
-      "vin": "3VV2B7AX0NM130289",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/1a31a882ecb9.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 25998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Acura RDX ",
+      "name": "2023 Acura RDX A-Spec AWD - Local, One Owner, Loaded!",
       "vin": "5J8TC2H64PL801520",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/7e744a24b84f.html",
       "year": 2023,
       "make": "Acura",
       "model": "RDX",
       "condition": "used",
-      "price": 43998.0,
+      "price": 39998.0,
       "price_currency": "CAD"
     },
     {
@@ -655,28 +677,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 BMW i4 eDrive40 - Local, One Owner, No Accidents!",
-      "vin": "WBY73AW09PFP43636",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/569c8df84338.html",
-      "year": 2023,
-      "make": "BMW",
-      "model": "i4",
-      "condition": "used",
-      "price": 44998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 Lariat 2.7 Ecoboost, Low Kms, No accidents, Loaded",
-      "vin": "1FTEW1EP9PFB87164",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/2c78aae3edf6.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 54998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Ford F-150 LARIAT 2.7 Ecoboost, No accidents, Loaded",
       "vin": "1FTEW1EP5PFA88678",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/f0c05d4eb18d.html",
@@ -688,14 +688,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Honda Odyssey Touring Auto - Fully Loaded, Local, One Owner!",
-      "vin": "5FNRL6H85PB502221",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/7b7ae676e40c.html",
+      "name": "2023 Hyundai Kona Preferred w/ Sun + Leather Pack AWD - Local, One Owner!",
+      "vin": "KM8K6CAB4PU050925",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/38756c847f61.html",
       "year": 2023,
-      "make": "Honda",
-      "model": "Odyssey",
+      "make": "Hyundai",
+      "model": "Kona",
       "condition": "used",
-      "price": 42498.0,
+      "price": 21998.0,
       "price_currency": "CAD"
     },
     {
@@ -717,7 +717,7 @@
       "make": "Lexus",
       "model": "RX",
       "condition": "used",
-      "price": 52998.0,
+      "price": 50998.0,
       "price_currency": "CAD"
     },
     {
@@ -728,7 +728,7 @@
       "make": "MINI",
       "model": "Countryman",
       "condition": "used",
-      "price": 34998.0,
+      "price": 31998.0,
       "price_currency": "CAD"
     },
     {
@@ -740,6 +740,17 @@
       "model": "CX-50",
       "condition": "used",
       "price": 35998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Mazda Mazda3 Sport GS Luxury AWD - Local, One Owner, No Accidents!",
+      "vin": "JM1BPBLM4P1604623",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/0028c5075c18.html",
+      "year": 2023,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 26998.0,
       "price_currency": "CAD"
     },
     {
@@ -776,17 +787,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota Camry Hybrid SE Upgrade, Local, One Owner, Low Kms",
-      "vin": "4T1B21HK8PU019957",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/c13a0fecfc4a.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Camry Hybrid",
-      "condition": "used",
-      "price": 36998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Toyota Camry Hybrid SE Upgrade CVT - Local, Low KMS, Certified!",
       "vin": "4T1B21HK6PU020038",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/f1b87574dc82.html",
@@ -795,6 +795,17 @@
       "model": "Camry Hybrid",
       "condition": "used",
       "price": 36998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Camry Hybrid XLE, Local, Low Kms, Fully Equipped",
+      "vin": "4T1B21HK5PU020077",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/ac17038a496a.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Camry Hybrid",
+      "condition": "used",
+      "price": 37998.0,
       "price_currency": "CAD"
     },
     {
@@ -809,14 +820,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota Corolla Hybrid LE AWD - Local, One Owner, Toyota Certified!",
-      "vin": "JTDBDMHE4PJ001726",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/19ead5103eb9.html",
+      "name": "2023 Toyota Corolla Hybrid Hybrid LE AWD - Local, No Accidents, Toyota Certified!",
+      "vin": "JTDBDMHE7P3006231",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/85cb3c870414.html",
       "year": 2023,
       "make": "Toyota",
-      "model": "Corolla Hybrid",
+      "model": "Corolla Hybrid Hybrid",
       "condition": "used",
-      "price": 28998.0,
+      "price": 24998.0,
       "price_currency": "CAD"
     },
     {
@@ -831,61 +842,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota Corolla SE CVT, Local, One owner, Low Kms",
-      "vin": "5YFB4MBE6PP167296",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/85ccdae4af59.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 24998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota Highlander Hybrid XLE AWD - Local, One Owner, No Accidents!",
-      "vin": "5TDKBRCH6PS137539",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/a8901f299946.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Highlander Hybrid",
-      "condition": "used",
-      "price": 50998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota RAV4 Prime XSE AWD - Local, One Owner, No Accidents!",
-      "vin": "JTMGB3FV3PD152063",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/78c6038ea754.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 48498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota RAV4 Prime XSE AWD - Local, One Owner, Toyota Certified!",
-      "vin": "JTMGB3FV8PD144105",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/e8e76f31b597.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 44998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota RAV4 XLE AWD - Local, One Owner, No Accidents!",
-      "vin": "2T3R1RFV3PW381859",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/3ba8a4ced383.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 35998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Toyota Tacoma Double Cab TRD Sport - Local, Good Shape, Toyota Certified!",
       "vin": "3TYDZ5BN1PT031489",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/57d680d3fb66.html",
@@ -894,6 +850,17 @@
       "model": "Tacoma",
       "condition": "used",
       "price": 48498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Tacoma Double Cab SR 4X4 - Local, One Owner, No Accidents!",
+      "vin": "3TYDZ5BN1PT033159",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/a6bf44a4ebc4.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 43498.0,
       "price_currency": "CAD"
     },
     {
@@ -908,20 +875,20 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Honda CR-V LX-B AWD - Local, No Accidents, Great Shape!",
-      "vin": "2HKRS4H22RH111941",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/fbf44a83da48.html",
+      "name": "2024 Honda CR-V LX-B AWD - Local, One Owner, No Accidents!",
+      "vin": "2HKRS4H28RH103942",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/e3fe3ec60bd5.html",
       "year": 2024,
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 31998.0,
+      "price": 31498.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Kona N Line Ultimate - Local, Loaded, No Accidents!",
+      "name": "2024 Hyundai Kona N Line Ultimate",
       "vin": "KM8HECA33RU111724",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/d84bcf09f4ff.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/ff5be41691e0.html",
       "year": 2024,
       "make": "Hyundai",
       "model": "Kona",
@@ -930,14 +897,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Lexus RX 350h Premium Pack - Local, No Accidents, One Owner",
+      "name": "2024 Lexus RX Hybrid 350h Premium Pack - Local, No Accidents, One Owner",
       "vin": "2T2BBMCAXRC027929",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/467fc61e201c.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/1894ed43dae1.html",
       "year": 2024,
       "make": "Lexus",
-      "model": "RX",
+      "model": "RX Hybrid",
       "condition": "used",
-      "price": 57998.0,
+      "price": 54498.0,
       "price_currency": "CAD"
     },
     {
@@ -952,58 +919,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru WRX Sport-Tech Manual - Fully Loaded, No Accidents!",
-      "vin": "JF1VBAN6XR9814478",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/b35ba29551ee.html",
+      "name": "2024 Subaru Crosstrek Touring CVT - Local, One Owner, Loaded!",
+      "vin": "JF2GUADC5R8210185",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/ee909ee74373.html",
       "year": 2024,
       "make": "Subaru",
-      "model": "WRX",
+      "model": "Crosstrek",
       "condition": "used",
-      "price": 32998.0,
+      "price": 25998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota bZ4X LE - Local, No Accidents, Toyota Certified!",
-      "vin": "JTMAAAAA8RA050148",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/44444dd34d1f.html",
+      "name": "2024 Toyota bZ4X LE Auto - Local, Toyota Certified, Well Maintained!",
+      "vin": "JTMAAAAA2RA051361",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/fe75db663450.html",
       "year": 2024,
       "make": "Toyota",
       "model": "bZ4X",
       "condition": "used",
-      "price": 28998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota bZ4X LE",
-      "vin": "JTMAAAAAXRA050104",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/fc2dd6a3a9fc.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "bZ4X",
-      "condition": "used",
-      "price": 27498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota bZ4X XLE",
-      "vin": "JTMABACA3RA048821",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/0e659abb7ffb.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "bZ4X",
-      "condition": "used",
-      "price": 35498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota bZ4X LE",
-      "vin": "JTMAAAAA8RA050716",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/006c92406091.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "bZ4X",
-      "condition": "used",
-      "price": 28498.0,
+      "price": 27998.0,
       "price_currency": "CAD"
     },
     {
@@ -1015,6 +949,17 @@
       "model": "Camry",
       "condition": "used",
       "price": 31498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Camry SE Upgrade Auto - Local, One Owner, No Accidents!",
+      "vin": "4T1S11AK9RU252178",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/f6c945b81fa9.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "used",
+      "price": 30998.0,
       "price_currency": "CAD"
     },
     {
@@ -1037,6 +982,17 @@
       "model": "Corolla Cross",
       "condition": "used",
       "price": 33998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Corolla Cross L",
+      "vin": "7MUAAAAG2RV079075",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/6c04632f149e.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "used",
+      "price": 29498.0,
       "price_currency": "CAD"
     },
     {
@@ -1073,6 +1029,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Toyota GR86 Premium AT, Local, One owner, Low Kms",
+      "vin": "JF1ZNBE1XR8754579",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/b9be2b65cd3d.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "GR86",
+      "condition": "used",
+      "price": 37498.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Toyota Grand Highlander Hybrid XLE - Local, One Owner, Toyota Certified!",
       "vin": "5TDACAB55RS016344",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/f6642f2b99a7.html",
@@ -1095,36 +1062,80 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota RAV4 Prime SE AWD - Local, One Owner, No Accidents, Certified",
-      "vin": "JTMGB3FVXRD224993",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/cfb12b0beac9.html",
+      "name": "2024 Toyota Grand Highlander Hybrid Platinum",
+      "vin": "5TDADAB5XRS002095",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/0ac5596e2338.html",
       "year": 2024,
       "make": "Toyota",
-      "model": "RAV4",
+      "model": "Grand Highlander Hybrid",
       "condition": "used",
-      "price": 47498.0,
+      "price": 54998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota RAV4 LE AWD, Local, Low Kms, No accidents",
-      "vin": "2T3B1RFV4RC485119",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/6d56ed66018f.html",
+      "name": "2024 Toyota Highlander Hybrid XLE AWD - Local, One Owner, Toyota Certified!",
+      "vin": "5TDKBRCH2RS627429",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/beee20ba0fea.html",
       "year": 2024,
       "make": "Toyota",
-      "model": "RAV4",
+      "model": "Highlander Hybrid",
       "condition": "used",
-      "price": 34998.0,
+      "price": 51998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Highlander Limited, Local, One owner, No accidents",
+      "vin": "5TDKDRBH7RS545305",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/9e8d8a225b80.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Highlander",
+      "condition": "used",
+      "price": 52998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Prius Prime SE",
+      "vin": "JTDACACU8R3012487",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/1e12efddce2c.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "used",
+      "price": 33498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota RAV4 Hybrid LE AWD - Local, One Owner, No Accidents, Certified!",
+      "vin": "2T3BWRFV9RW194244",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/229e81bdc726.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "condition": "used",
+      "price": 37998.0,
       "price_currency": "CAD"
     },
     {
       "name": "2024 Toyota RAV4 LE AWD - Local, One Owner, Toyota Certified!",
-      "vin": "2T3B1RFV3RC483409",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/24eed45dba07.html",
+      "vin": "2T3B1RFV3RC448367",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/9e8ad2ca9b51.html",
       "year": 2024,
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 35498.0,
+      "price": 32498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota RAV4 XLE",
+      "vin": "2T3R1RFV8RC440988",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/49e9102ab548.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 37998.0,
       "price_currency": "CAD"
     },
     {
@@ -1172,6 +1183,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Toyota Tacoma Double Cab Sport Plus - Local, One Owner, No Accidents!",
+      "vin": "3TYLB5JN7RT048625",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/e959e86ef55e.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 50998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Volkswagen Atlas Cross Sport Highline, Local, No accidents",
       "vin": "1V2BE2CA9RC212514",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/100863c2222a.html",
@@ -1205,14 +1227,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue ",
+      "name": "2025 Ford F-150 STX 4WD SuperCrew - FX4, Local, One Owner, No Accidents!",
+      "vin": "1FTEW2LP3SFA87045",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/b41b682d77d6.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 49998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Honda CR-V Hybrid EX-L AWD - Local, One Owner, No Accidents!",
+      "vin": "2HKRS6H77SH222630",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/a396a66693e3.html",
+      "year": 2025,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 41498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Venue Ultimate Denim - Local, Like-New, No Accidents!",
       "vin": "KMHRC8A35SU395578",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/008856125b01.html",
       "year": 2025,
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 25998.0,
+      "price": 22998.0,
       "price_currency": "CAD"
     },
     {
@@ -1224,17 +1268,6 @@
       "model": "Rogue",
       "condition": "used",
       "price": 27498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Polestar 2 ",
-      "vin": "YSMFE3KA9SL313654",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/e50a89abce35.html",
-      "year": 2025,
-      "make": "Polestar",
-      "model": "2",
-      "condition": "used",
-      "price": 35988.0,
       "price_currency": "CAD"
     },
     {
@@ -1260,25 +1293,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota 4Runner SR5 4WD - Local, One Owner, No Accidents!",
-      "vin": "JTEVA5BR2S5020487",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/051c297cdcdd.html",
+      "name": "2025 Toyota 4Runner TRD Off Road Premium - Local, One Owner, No Accidents!",
+      "vin": "JTEVA5BR7S5052609",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/f309a2f7ccec.html",
       "year": 2025,
       "make": "Toyota",
       "model": "4Runner",
       "condition": "used",
-      "price": 58998.0,
+      "price": 64498.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Corolla Cross Hybrid ",
+      "name": "2025 Toyota Camry SE Upgrade - Local, One Owner, No Accidents!",
+      "vin": "4T1DAACK0SU617990",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/09c78eb21d9a.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "used",
+      "price": 37498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota Corolla Cross Hybrid XSE AWD - Local, One Owner, Fully Loaded!",
       "vin": "7MUFBABG6SV079409",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/de2c96a24288.html",
       "year": 2025,
       "make": "Toyota",
       "model": "Corolla Cross Hybrid",
       "condition": "used",
-      "price": 41998.0,
+      "price": 39498.0,
       "price_currency": "CAD"
     },
     {
@@ -1304,14 +1348,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Corolla Hybrid XSE AWD - Local, One Owner, Fully Loaded!",
-      "vin": "JTDBDMHEXS3022478",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/ca76d6cd79b2.html",
+      "name": "2025 Toyota Corolla Cross LE Premium AWD - Local, One Owner, No Accidents!",
+      "vin": "7MUBAABG1SV125343",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/e308fdb07a67.html",
       "year": 2025,
       "make": "Toyota",
-      "model": "Corolla Hybrid",
+      "model": "Corolla Cross",
       "condition": "used",
-      "price": 33498.0,
+      "price": 34498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota Corolla Cross L FWD, Low Kms, No accidents",
+      "vin": "7MUAAAAG7SV134268",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/a900348251be.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "used",
+      "price": 29998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota Corolla Hatchback SE CVT, Local, Low Kms, No accidents",
+      "vin": "JTNK4MBE9S3234888",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/948652e36404.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 24998.0,
       "price_currency": "CAD"
     },
     {
@@ -1333,18 +1399,7 @@
       "make": "Toyota",
       "model": "GR Corolla",
       "condition": "used",
-      "price": 52998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Toyota Grand Highlander Hybrid Platinum Max - Local, One Owner, No Accidents!",
-      "vin": "5TDADAB59SS015765",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/fb2fadc79473.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Grand Highlander Hybrid",
-      "condition": "used",
-      "price": 71998.0,
+      "price": 48998.0,
       "price_currency": "CAD"
     },
     {
@@ -1359,23 +1414,45 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Highlander Hybrid Platinum AWD - Top of the Line, Toyota Certified!",
-      "vin": "5TDEBRCH0SS645950",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/42ef0961152a.html",
+      "name": "2025 Toyota Highlander XSE AWD - Local, One Owner, Toyota Certified!",
+      "vin": "5TDKDRBH5SS590815",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/d5ac5117c35e.html",
       "year": 2025,
       "make": "Toyota",
-      "model": "Highlander Hybrid",
+      "model": "Highlander",
       "condition": "used",
-      "price": 63998.0,
+      "price": 53998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota RAV4 Limited AWD - Local, Fully Loaded, No Accidents!",
-      "vin": "2T3D1RFVXSC531891",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/67f44af3b436.html",
+      "name": "2025 Toyota Prius Plug-In Hybrid XSE Auto - Local, One Owner, No Accidents, Certified!",
+      "vin": "JTDACACU6S3050533",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/064b21e3673a.html",
       "year": 2025,
       "make": "Toyota",
-      "model": "RAV4",
+      "model": "Prius Prime",
+      "condition": "used",
+      "price": 35998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota RAV4 Hybrid LE AWD - Local, One Owner, No Accidents!",
+      "vin": "2T3BWRFV1SW257438",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/84dbe4892d27.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "condition": "used",
+      "price": 41998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota RAV4 Hybrid XLE Premium - Local, No Accidents, Toyota Certified!",
+      "vin": "2T3RWRFV5SW288027",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/d7723aed5330.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
       "condition": "used",
       "price": 45998.0,
       "price_currency": "CAD"
@@ -1388,7 +1465,29 @@
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 46998.0,
+      "price": 43998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota RAV4 XLE",
+      "vin": "2T3R1RFV4SW612406",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/25b0cd0f5a05.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 40998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota RAV4 LE AWD, Local, One owner, No accidents",
+      "vin": "2T3B1RFV6SC523309",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/5dd1a66fa8f1.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 35998.0,
       "price_currency": "CAD"
     },
     {
@@ -1425,6 +1524,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Honda Civic Sedan Hybrid Sport, Local, Low Kms, No accidents",
+      "vin": "2HGFE4F82TH007372",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/070235ca030d.html",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "used",
+      "price": 34498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-30 CX30 GS AWD KURO, Like NEW, Local, Low Kms",
+      "vin": "3MVDMBCL4TM122478",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/6faf68c0fe7c.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "used",
+      "price": 33998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Corolla Hybrid LE",
+      "vin": "JTDBCMFE3T3150312",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/9fdeac552c3c.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Corolla Hybrid",
+      "condition": "used",
+      "price": 31498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Corolla LE",
+      "vin": "5YFB4MDE1TP405336",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/806aebd192bd.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 23998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Toyota Grand Highlander Hybrid Limited 7P - Rare, Local, One Owner, Certified!",
       "vin": "5TDACAB57TS066282",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/501f56d25c53.html",
@@ -1454,18 +1597,18 @@
       "make": "Toyota",
       "model": "Grand Highlander",
       "condition": "used",
-      "price": 60998.0,
+      "price": 56998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota RAV4 Plug-in Hybrid XSE",
-      "vin": "JTM7ERAV5TD030848",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/4b5b55dba94b.html",
+      "name": "2026 Toyota Prius Plug-In Hybrid XSE Premium - Local, Fully Loaded, One Owner, No Accidents!",
+      "vin": "JTDACACU9T3056604",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/b53f691869fa.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "RAV4 Plug-In Hybrid",
+      "model": "Prius Prime",
       "condition": "used",
-      "price": 60998.0,
+      "price": 39498.0,
       "price_currency": "CAD"
     },
     {
@@ -2093,6 +2236,17 @@
       "model": "Tacoma",
       "condition": "new",
       "price": 64829.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiser 4WD - Local, One Owner, No Accidents, Certified!",
+      "vin": "JTEABFAJ8VK075318",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/used/675a2755565f.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser 4WD - Local, One Owner, No Accidents, Certified!",
+      "condition": "used",
+      "price": 80998.0,
       "price_currency": "CAD"
     },
     {
