@@ -1,7 +1,7 @@
 {
   "dealership": "Destination Toyota Burnaby",
-  "generated_at": "2026-11-18T22:11:58",
-  "vehicle_count": 341,
+  "generated_at": "2026-12-10T20:10:42",
+  "vehicle_count": 394,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1481,24 +1481,13 @@
     },
     {
       "name": "2026 Toyota 4Runner TRD SPORT",
-      "vin": "JTEVA5BRXT5171742",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a23c14bfefc2.html",
+      "vin": "JTEVA5BR8T5172873",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/efd1284b5795.html",
       "year": 2026,
       "make": "Toyota",
       "model": "4Runner",
       "condition": "new",
-      "price": 63374.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota 4Runner TRD SPORT,PREMIUM PAINT",
-      "vin": "JTEVA5BR0T5172141",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/e1ed4ca78acd.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "4Runner",
-      "condition": "new",
-      "price": 63724.0,
+      "price": 62384.0,
       "price_currency": "CAD"
     },
     {
@@ -1524,28 +1513,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Camry BLACK INTERIOR,PREMIUM PAINT",
-      "vin": "4T1DBADK0TUV70339",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c8807ff4d885.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "new",
-      "price": 48797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Camry BLACK INTERIOR,PREMIUM PAINT",
-      "vin": "4T1DBADK0TUV70340",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c4d1d1c8c6e5.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "new",
-      "price": 48797.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Toyota Camry XSE AWD - BLACK INTERIOR",
       "vin": "4T1DBADK6TU569988",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ae8b91cd872f.html",
@@ -1568,50 +1535,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Corolla Cross XLE AWD,PREMIUM PAINT",
-      "vin": "7MUDAABG1TV215960",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/97afa656ca64.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 40749.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross LE FWD,PREMIUM PAINT",
-      "vin": "7MUCAAAG0TV234092",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/d520cc1a3d74.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 33499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross LE FWD",
-      "vin": "7MUCAAAGXTV234732",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/dcfd84091cb9.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 33149.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross L AWD",
-      "vin": "7MUAAABG0TV217170",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0680f8e061f7.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 32494.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Toyota Corolla Cross LE FWD",
       "vin": "7MUCAAAG8TV235751",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/810dbbe42aeb.html",
@@ -1621,15 +1544,6 @@
       "condition": "new",
       "price": 33149.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross LE PREMIUM AWD,PREMIUM PAINT",
-      "vin": "7MUBAABG0TVV70369",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/077a8e801e2b.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new"
     },
     {
       "name": "2026 Toyota Corolla Cross L FWD",
@@ -1643,75 +1557,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Corolla Cross LE PREMIUM AWD",
-      "vin": "7MUBAABG0TVV70454",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/58ab3789a8ac.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 37510.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross LE AWD",
-      "vin": "7MUCAABG0TVV704S2",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/82a181393a39.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 35285.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross LE AWD",
-      "vin": "7MUCAABG0TVV70453",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c9bdfd50317e.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 36275.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross LE PREMIUM AWD",
-      "vin": "7MUBAABG0TVV70455",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a334e909d432.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 37510.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross XLE AWD",
-      "vin": "7MUDAABG0TVV70456",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a0d198f96853.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 40895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Cross LE AWD,PREMIUM PAINT",
-      "vin": "7MUCAABG8TV215482",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f7c31917fd23.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "new",
-      "price": 34519.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Toyota Corolla Cross L FWD",
-      "vin": "7MUAAAAG0TVV70501",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/e4ec124267bd.html",
+      "vin": "7MUAAAAG0TVV70399",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/9e5bd146fbe9.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Corolla Cross",
@@ -1720,14 +1568,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Corolla LE CVT",
-      "vin": "SYFB4MDE0TPV703Z2",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/fcc83dcb5f36.html",
+      "name": "2026 Toyota Corolla Cross L FWD",
+      "vin": "7MUAAAAG0TVV70501",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4d591300fe36.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "Corolla",
+      "model": "Corolla Cross",
       "condition": "new",
-      "price": 28764.0,
+      "price": 31830.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Corolla Cross LE PREMIUM AWD",
+      "vin": "7MUBAABG0TVV70454",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/eec7c9734f5e.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "new",
+      "price": 37510.0,
       "price_currency": "CAD"
     },
     {
@@ -1742,9 +1601,20 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Toyota Crown Signia LIMITED,PREMIUM PAINT",
+      "vin": "JTDACAAJ2T3036378",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b3d05ae4f36a.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Crown Signia",
+      "condition": "new",
+      "price": 61272.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Toyota Grand Highlander XLE",
       "vin": "5TDAAABS0T5V70487",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b011aab0d861.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/24eb67f51a41.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Grand Highlander",
@@ -1753,14 +1623,80 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Toyota Highlander Hybrid XLE,PREMIUM PAINT",
+      "vin": "5TDKBRCH8TS737795",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a3a678861642.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
+      "condition": "new",
+      "price": 57247.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Highlander Hybrid XLE",
+      "vin": "5TDKBRCH9TS737241",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7142008102c2.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
+      "condition": "new",
+      "price": 56897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Highlander Hybrid PLATINUM,PREMIUM PAINT",
+      "vin": "5TDEBRCH8TS736322",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/41d12b38474a.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
+      "condition": "new",
+      "price": 64498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Highlander Hybrid XLE,PREMIUM PAINT",
+      "vin": "5TDKBRCH8TS737540",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f10de1919d51.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
+      "condition": "new",
+      "price": 57247.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Toyota Highlander PLATINUM,PREMIUM PAINT",
-      "vin": "5TDKDRBH0T5T6323Z",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7240b74b93a5.html",
+      "vin": "5TDKDRBH7TS624271",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0f5f12bae213.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Highlander",
       "condition": "new",
       "price": 61648.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Highlander PLATINUM",
+      "vin": "5TDKDRBH5TS624401",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/55b61dbfb0e7.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander",
+      "condition": "new",
+      "price": 61298.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Highlander XLE AWD,PREMIUM PAINT",
+      "vin": "5TDKDRBHXTS624362",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/dec8f20a913d.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander",
+      "condition": "new",
+      "price": 53947.0,
       "price_currency": "CAD"
     },
     {
@@ -1772,6 +1708,72 @@
       "model": "RAV4 Plug-In Hybrid",
       "condition": "new",
       "price": 61230.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 Plug-in Hybrid XSE PHEV,PREMIUM PAINT",
+      "vin": "JTM7ERAV0TJ055738",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a85b074af775.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4 Plug-In Hybrid",
+      "condition": "new",
+      "price": 59367.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 Plug-in Hybrid SE PHEV",
+      "vin": "JTM7ERAV9TD043733",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2abbf723f2bc.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4 Plug-In Hybrid",
+      "condition": "new",
+      "price": 52049.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 Plug-in Hybrid XSE PHEV TECHNOLOGY PACKAGE,PREMIUM PAINT",
+      "vin": "JTM7ERAV7TD044265",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2797a7520031.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4 Plug-In Hybrid",
+      "condition": "new",
+      "price": 63307.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 LIMITED,PREMIUM PAINT",
+      "vin": "2T36CRAV0TW144180",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/9b0ea598d073.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "new",
+      "price": 57808.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 XSE TECHNOLOGY PACKAGE,PREMIUM PAINT",
+      "vin": "2T36CRAV9TW145103",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/be134385c678.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "new",
+      "price": 57473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 XSE TECHNOLOGY PACKAGE",
+      "vin": "2T36CRAV0TW150495",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/cc17601b256b.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "new",
+      "price": 57908.0,
       "price_currency": "CAD"
     },
     {
@@ -1787,28 +1789,6 @@
     },
     {
       "name": "2026 Toyota Sienna XSE FWD 7-PASS",
-      "vin": "5TDGRKEC0TS350622",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/86a80f571a05.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Sienna",
-      "condition": "new",
-      "price": 57532.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Sienna XSE FWD 7-PASS,PREMIUM PAINT",
-      "vin": "5TDGRKEC0TS351673",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b5cd0d28a3a1.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Sienna",
-      "condition": "new",
-      "price": 57882.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Sienna XSE FWD 7-PASS",
       "vin": "5TDGRKEC1TS348717",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/29d4bdc98734.html",
       "year": 2026,
@@ -1816,17 +1796,6 @@
       "model": "Sienna",
       "condition": "new",
       "price": 57532.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Sienna XSE FWD 7-PASS,PREMIUM PAINT",
-      "vin": "5TDGRKEC5TS352091",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/77670b6b969f.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Sienna",
-      "condition": "new",
-      "price": 57882.0,
       "price_currency": "CAD"
     },
     {
@@ -1907,17 +1876,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Sienna XSE FWD 7-PASS,PREMIUM PAINT",
-      "vin": "5TDGRKEC6TS355324",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/19fc955ae0f2.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Sienna",
-      "condition": "new",
-      "price": 57882.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Toyota Sienna XSE TECHNOLOGY PACKAGE,PREMIUM PAINT",
       "vin": "5TDGSKFC5TS298407",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/1613f40fd96b.html",
@@ -1930,44 +1888,79 @@
     },
     {
       "name": "2026 Toyota Sienna LIMITED AWD 7-PASS",
-      "vin": "5TDGSKFC1TS298016",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4306c86c7062.html",
+      "vin": "5TDGSKFC1TS300458",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/6b2bd29bc495.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Sienna",
       "condition": "new",
-      "price": 73045.0,
+      "price": 72055.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna XSE TECHNOLOGY PACKAGE",
+      "vin": "5TDGSKFC9TS302894",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/397027bd616a.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 67131.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Toyota Sienna LIMITED AWD 7-PASS,PREMIUM PAINT",
-      "vin": "5TDGSKFC9TS299611",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2fcb1512c8ee.html",
+      "vin": "5TDGSKFC7TS308824",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/dfa38e393e67.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Sienna",
       "condition": "new",
-      "price": 73395.0,
+      "price": 72405.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma Double Cab SR5+",
-      "vin": "3TYLB5JN0TTV70346",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/9f3b7318b51c.html",
+      "name": "2026 Toyota Sienna LIMITED AWD 7-PASS,PREMIUM PAINT",
+      "vin": "5TDGSKFC9TS309246",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f4f28cf65d6c.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
+      "model": "Sienna",
+      "condition": "new",
+      "price": 72405.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
-      "vin": "3TYLB5JN0TT151389",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/bef5176f7b77.html",
+      "name": "2026 Toyota Sienna LIMITED AWD 7-PASS,PREMIUM PAINT",
+      "vin": "5TDGSKFC5TS308837",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/61c8db28affd.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "Tacoma",
+      "model": "Sienna",
       "condition": "new",
-      "price": 64829.0,
+      "price": 72405.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna LIMITED AWD 7-PASS",
+      "vin": "5TDGSKFC6TS305400",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c38cbeb142d8.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 72055.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna XSE TECHNOLOGY PACKAGE",
+      "vin": "5TDGSKFC1TS308480",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4fd5f67f9d1f.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 67131.0,
       "price_currency": "CAD"
     },
     {
@@ -1983,143 +1976,8 @@
     },
     {
       "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
-      "vin": "3TYLB5JN0TTV70376",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b9216f973c84.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD SPORT PREMIUM",
-      "vin": "3TYLB5JN0TTV70377",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/1bdffc6e2313.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD SPORT PREMIUM",
-      "vin": "3TYLB5JN0TTV70378",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4085f0aa9dbd.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD SPORT +",
-      "vin": "3TYLB5JN0TTV70464",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/bee3176675f6.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD+",
-      "vin": "3TYLB5JN0TTV7046Z",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7ff51714bd2c.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab SR5+",
-      "vin": "3TYLB5JN0TTV70467",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/9a5455ee6904.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD+",
-      "vin": "3TYLB5JN0TTV70465",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/48c57d6aa67a.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab SR5",
-      "vin": "3TYLB5JN0TTV70466",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/6b0255b42055.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD",
-      "vin": "3TYLB5JN0TTV70473",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c57dfaf75705.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD+",
-      "vin": "3TYLB5JN0TTV7047S",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a949a3b40a71.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab SR5",
-      "vin": "3TYLB5JN0TTV70470",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/857fef2cadc8.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD",
-      "vin": "3TYLB5JN0TTV70472",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/25cf95063d2c.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD+",
-      "vin": "3TYLB5JN0TTV70463",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f9c2d4b4730a.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD",
-      "vin": "3TYLB5JN0TTV70461",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5e2812026465.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
-      "vin": "3TYLB5JN0TTV70469",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a46499ed0a5c.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
-      "vin": "3TYLB5JN0TTT63310",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/189df8578f0e.html",
+      "vin": "3TYLB5JN8TT166707",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b03cb160786e.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Tacoma",
@@ -2128,60 +1986,125 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma TRD OFF-ROAD",
-      "vin": "3TYLBSJN0TTV7034S",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/80b2e4bdee8c.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma TRD OFF-ROAD PREMIUM",
-      "vin": "3TYLCSLN0TTV703S1",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/41f11fcb51ec.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Toyota Tacoma TRD SPORT +",
-      "vin": "3TYLB5JN1TT153409",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c88e07fb0776.html",
+      "name": "2026 Toyota Tacoma Double Cab TRD SPORT PREMIUM,PREMIUM PAINT",
+      "vin": "3TYLB5JN0TTT63290",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7e1e078dbabc.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Tacoma",
       "condition": "new",
-      "price": 59426.0,
+      "price": 63933.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma SR5+",
-      "vin": "3TYLBSJN0TTV70471",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/e6bfd2690e5a.html",
+      "name": "2026 Toyota Tacoma Double Cab TRD SPORT PREMIUM",
+      "vin": "3TYLB5JN0TTV70532",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b6d151fdf2b2.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Tacoma",
-      "condition": "new"
+      "condition": "new",
+      "price": 64563.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma TRD OFF-ROAD PREMIUM",
-      "vin": "3TYLCSLN0TTV70478",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f4b9bf5718bf.html",
+      "name": "2026 Toyota Tacoma Double Cab TRD SPORT +",
+      "vin": "3TYLB5JN0TTV70464",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/32af128321db.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Tacoma",
-      "condition": "new"
+      "condition": "new",
+      "price": 59874.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma SR5+",
-      "vin": "3TYLBSJN0TTV70468",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/07537cd90415.html",
+      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD+",
+      "vin": "3TYLB5JN0TTV7046Z",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/d1baf5725dff.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Tacoma",
-      "condition": "new"
+      "condition": "new",
+      "price": 60289.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD",
+      "vin": "3TYLB5JN0TTV70461",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/526e7346915c.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 56449.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD+",
+      "vin": "3TYLB5JN0TTV70463",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0a3ca38b41fe.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 60289.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD+",
+      "vin": "3TYLB5JN0TTV70465",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/6bdb53ffc0d0.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 60289.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
+      "vin": "3TYLB5JN0TTV70376",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f515bf2e60c4.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 64821.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD+",
+      "vin": "3TYLB5JN0TTV7047S",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2191dfa0c4bf.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 60289.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
+      "vin": "3TYLB5JN7TT164334",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/1562b8373ee6.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 64829.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota 4Runner TRD OFF ROAD PREMIUM",
+      "vin": "JTEVA5BR0V5194482",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/6e9320442e3d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "4Runner",
+      "condition": "new",
+      "price": 66630.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Toyota bZ Woodland ,PREMIUM PAINT",
@@ -2207,13 +2130,24 @@
     },
     {
       "name": "2027 Toyota bZ Woodland - PREMIUM PACKAGE",
-      "vin": "JTMBGAHB0VYV70451",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f9eeac9ba3a8.html",
+      "vin": "JTMBGAHB3VY647145",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7193b824d1fb.html",
       "year": 2027,
       "make": "Toyota",
       "model": "bZ",
       "condition": "new",
       "price": 66967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ Woodland ",
+      "vin": "JTMBGAHB0VYV70598",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/366f9c7ee38d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 61967.0,
       "price_currency": "CAD"
     },
     {
@@ -2224,40 +2158,7 @@
       "make": "Toyota",
       "model": "bZ",
       "condition": "new",
-      "price": 49387.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ LIMITED AWD",
-      "vin": "JTMADAFB8VA015936",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/480d0705d91a.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 63747.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE FWD,PREMIUM PAINT",
-      "vin": "JTMAFAEB9VA014967",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0be2ca3b2eb5.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 43137.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE FWD,PREMIUM PAINT",
-      "vin": "JTMAFAEB6VA014974",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5794f1251a1a.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 43137.0,
+      "price": 48397.0,
       "price_currency": "CAD"
     },
     {
@@ -2294,61 +2195,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
-      "vin": "JTMADAFB6VA017734",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/aa08a96aaf3d.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47879.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
-      "vin": "JTMADAFB0VAV70445",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/646ee371e509.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47879.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE FWD",
-      "vin": "JTMAFAEB0VAV70448",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0c5275b5b53a.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 42787.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
-      "vin": "JTMADAFB0VAV70443",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/41743f12ab72.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47879.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
-      "vin": "JTMADAFB0VAV70446",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a489bd35e5e5.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47879.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Toyota bZ XLE AWD",
       "vin": "JTMADAFB0VAV70435",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/9b8271d678c7.html",
@@ -2357,72 +2203,6 @@
       "model": "bZ",
       "condition": "new",
       "price": 56457.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE FWD,PREMIUM PAINT",
-      "vin": "JTMAFAEB0VAV70447",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/1ad88baa538b.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 43137.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE AWD",
-      "vin": "JTMADAFB0VAV70441",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/279c6c0e769d.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47529.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
-      "vin": "JTMADAFB0VAV70444",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/446bf1260e67.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47879.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE AWD",
-      "vin": "JTMADAFB0VAV70442",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f96bf9ad2c6b.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47529.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE AWD",
-      "vin": "JTMADAFB0VAV70438",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/fe19c04f9ef1.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47529.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE AWD",
-      "vin": "JTMADAFB0VAV70440",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7d0d91148b80.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 47529.0,
       "price_currency": "CAD"
     },
     {
@@ -2448,9 +2228,53 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB7VA018584",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4fb100ad9329.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE FWD",
+      "vin": "JTMAFAEB8VA016788",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/fe2ce7997302.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 42787.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB5VJ038526",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/59ea38cb9eec.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 56807.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE FWD,PREMIUM PAINT",
+      "vin": "JTMAFAEB2VA016821",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f2a7ff545f27.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 43137.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Toyota bZ XLE AWD",
-      "vin": "JTMADAFB8VJ037726",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/63266f2c43b0.html",
+      "vin": "JTMADAFB5VJ038137",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/8c773e91d460.html",
       "year": 2027,
       "make": "Toyota",
       "model": "bZ",
@@ -2459,25 +2283,300 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE",
-      "vin": "JTMAAAAD7VJ032910",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/82f2d9204bb0.html",
+      "name": "2027 Toyota bZ XLE FWD",
+      "vin": "JTMAFAEB7VA016667",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/e14c8e9f0041.html",
       "year": 2027,
       "make": "Toyota",
-      "model": "C-HR",
+      "model": "bZ",
       "condition": "new",
-      "price": 56457.0,
+      "price": 42787.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE,PREMIUM PAINT",
-      "vin": "JTMAAAAD0TJV70301",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/60fde0419402.html",
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70595",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/bc8ffbbb4ea2.html",
       "year": 2027,
       "make": "Toyota",
-      "model": "C-HR",
+      "model": "bZ",
       "condition": "new",
-      "price": 58002.0,
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70594",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/8ce8526d1409.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70S79",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/41ba3823ed34.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70591",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ad6898ae8614.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70599",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/06af64da621f.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70590",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/82ba6705c19f.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70588",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2af6771e2dda.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70S82",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/18bfc0a11d5c.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70575",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/8fb1cff0e10f.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70574",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5c1818651b1e.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70587",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f4e74f12b9a3.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70577",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/1d40c9cfce64.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70583",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/93eb8ea7e2d6.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70586",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5d5601687bb8.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70592",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/616ec5689a13.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70576",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/d60b81e4d73d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70578",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c6e81816763f.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70S8S",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/34815f322b8d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70580",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0007fef87c03.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70573",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a95fd0cc5b11.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70597",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/e1d6192cc996.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70S96",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/aba078915f31.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70584",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b0296a822fb7.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VAV70581",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4c1b02ddffc0.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47529.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD,PREMIUM PAINT",
+      "vin": "JTMADAFB0VAV70600",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/014536562d37.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 47879.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE FWD",
+      "vin": "JTMAFAEB6VA017034",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7160759ae9a5.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 42787.0,
       "price_currency": "CAD"
     },
     {
@@ -2514,50 +2613,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE,PREMIUM PAINT",
-      "vin": "JTMAAAAD1VJ035253",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ee3614df1922.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "C-HR",
-      "condition": "new",
-      "price": 57012.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE",
-      "vin": "JTMAAAAD8VJ036609",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5f4aa7b221af.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "C-HR",
-      "condition": "new",
-      "price": 56457.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota C-HR C-HR XSE AWD - BLACK INTERIOR,PREMIUM PAINT",
-      "vin": "JTMAAAAD0VJV70394",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/d0d07047239b.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "C-HR",
-      "condition": "new",
-      "price": 52357.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota C-HR C-HR XSE AWD - BLACK INTERIOR,PREMIUM PAINT",
-      "vin": "JTMAAAAD0VJV70393",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/aa732ca823be.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "C-HR",
-      "condition": "new",
-      "price": 52357.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE",
       "vin": "JTMAAAAD1VJ035124",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/d2ae404e7c54.html",
@@ -2566,17 +2621,6 @@
       "model": "C-HR",
       "condition": "new",
       "price": 56457.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota C-HR C-HR SE FWD",
-      "vin": "JTMABABD2VJ044118",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/737d18c6c599.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "C-HR",
-      "condition": "new",
-      "price": 46957.0,
       "price_currency": "CAD"
     },
     {
@@ -2591,14 +2635,256 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota Camry BLACK INTERIOR",
-      "vin": "4T1DBADK4VU075552",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/9f2552fa3c43.html",
+      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE",
+      "vin": "JTMAAAAD1VJ038069",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a33d9d64663c.html",
       "year": 2027,
       "make": "Toyota",
-      "model": "Camry",
+      "model": "C-HR",
       "condition": "new",
-      "price": 47892.0,
+      "price": 57447.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD - BLACK INTERIOR,PREMIUM PAINT",
+      "vin": "JTMAAAADXVJ036840",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7f00d47c1c64.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 53347.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD - BLACK INTERIOR,PREMIUM PAINT",
+      "vin": "JTMAAAAD5VJ037958",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f33d02443047.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 53347.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD,PREMIUM PAINT",
+      "vin": "JTMABABD8VJ039506",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c84eb5ae1cd5.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 48297.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE,PREMIUM PAINT",
+      "vin": "JTMAAAAD0VJV70301",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/24bcfa7d9578.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 58002.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD - BLACK INTERIOR,PREMIUM PAINT",
+      "vin": "JTMAAAAD0VJV70524",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/32edb49d7d75.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 53347.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD",
+      "vin": "JTMABABD4VJ047134",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/e387b8525891.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 47947.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD - BLACK INTERIOR",
+      "vin": "JTMAAAAD3VJ039207",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/927e7bb3c5c2.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 52997.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD,PREMIUM PAINT",
+      "vin": "JTMABABD1VJ047267",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/caff1594fd88.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 48297.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE",
+      "vin": "JTMAAAADXVJ038846",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ef6b7e160ff2.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 57447.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD,PREMIUM PAINT",
+      "vin": "JTMABABD4VJ047280",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5b62b5d0ee27.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 48297.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD - BLACK INTERIOR",
+      "vin": "JTMAAAAD0VJ039004",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/30cdd7e0a1e6.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 52997.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD,PREMIUM PAINT",
+      "vin": "JTMABABD6VJ047300",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b477d6ffdac8.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 48297.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD - BLACK INTERIOR",
+      "vin": "JTMAAAAD0VJV70554",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/273f53dff50d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 52997.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD",
+      "vin": "JTMABABD0VJV70562",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5b815812ad54.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 47947.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE,PREMIUM PAINT",
+      "vin": "JTMAAAAD0VJV705S6",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/92f4fb779ffe.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 58002.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD",
+      "vin": "JTMABABD0VJV70564",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/108640755b6b.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 47947.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD",
+      "vin": "JTMABABD5VJ046610",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/da13be073674.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 47947.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD,PREMIUM PAINT",
+      "vin": "JTMABABD0VJV70561",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/3a05a1e401b3.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 48297.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD",
+      "vin": "JTMABABD0VJV70S63",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/666074a74a8c.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 47947.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR XSE AWD PREMIUM PACKAGE",
+      "vin": "JTMAAAAD5VJ039970",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4e590dce3f9e.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 57447.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD",
+      "vin": "JTMABABD0VJ047468",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0cd8880e8085.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 46957.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR C-HR SE FWD",
+      "vin": "JTMABABDXVJ047459",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/42f43ed5f46b.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 47947.0,
       "price_currency": "CAD"
     },
     {
@@ -2613,53 +2899,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota Camry SE FWD",
-      "vin": "4T1DAACK6VU800606",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/06c4a0a2bf4d.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "new",
-      "price": 37552.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Camry SE UPGRADE FWD,PREMIUM PAINT",
-      "vin": "4T1DAACK5VU375735",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ba077bc1deee.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "new",
-      "price": 40942.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Camry BLACK INTERIOR",
-      "vin": "4T1DBADK0VUV70375",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/e8d9e6be4fad.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "new",
-      "price": 47892.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Toyota Camry SE UPGRADE FWD",
       "vin": "4T1DAACK8VU805757",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/75604fc0bb27.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "new",
-      "price": 39602.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Camry SE UPGRADE FWD",
-      "vin": "4T1DAACK4VU800586",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/769fcdbe5699.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Camry",
@@ -2679,31 +2921,75 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Toyota Camry BLACK INTERIOR,PREMIUM PAINT",
+      "vin": "4T1DBADK3VU079821",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ca611e7980d8.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "new",
+      "price": 48797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Camry BLACK INTERIOR",
+      "vin": "4T1DBADKXVU081596",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/85d6c09cf17a.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "new",
+      "price": 47892.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Camry BLACK INTERIOR,PREMIUM PAINT",
+      "vin": "4T1DBADK0VU081560",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/440809e03168.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "new",
+      "price": 48797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Cross L AWD,PREMIUM PAINT",
+      "vin": "7MUAAABG0VVV70558",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/af35758c89d7.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "new",
+      "price": 34570.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Cross L AWD",
+      "vin": "7MUAAABG0VVV705S7",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/9bf580814e50.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "new",
+      "price": 34220.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Cross LE FWD",
+      "vin": "7MUCAAAG0VVV70601",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5b046132f4a7.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "new",
+      "price": 35055.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Toyota Corolla Hatchback SE UPGRADE",
       "vin": "JTNK4MBE5V3279024",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/edd3bb0451db.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "new",
-      "price": 31362.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Corolla Hatchback SE PLUS",
-      "vin": "JTNK4MBE0V3V70458",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/1aa53a77994b.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "new",
-      "price": 29732.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Corolla Hatchback SE UPGRADE",
-      "vin": "JTNK4MBE0V3V70459",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a0296ed380d8.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Corolla",
@@ -2724,8 +3010,8 @@
     },
     {
       "name": "2027 Toyota Corolla Hatchback SE UPGRADE",
-      "vin": "JTNK4MBE0V3V70503",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/52b53d4ae202.html",
+      "vin": "JTNK4MBE0V3V70531",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/8d231aed7ac2.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Corolla",
@@ -2734,25 +3020,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota Corolla Sedan SE UPGRADE",
-      "vin": "5YFB4MBE0TPV70175",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/9a4639962950.html",
+      "name": "2027 Toyota Corolla Hatchback SE PLUS",
+      "vin": "JTNK4MBE2V3281104",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c010af523473.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Corolla",
       "condition": "new",
-      "price": 33822.0,
+      "price": 29732.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota Corolla XSE CVT",
-      "vin": "5YFB4MBE2VP302514",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/6491ab2c8c2d.html",
+      "name": "2027 Toyota Corolla Hatchback SE UPGRADE",
+      "vin": "JTNK4MBE2V3281314",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/26c5e877d339.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Corolla",
       "condition": "new",
-      "price": 35574.0,
+      "price": 31362.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Hatchback SE PLUS",
+      "vin": "JTNK4MBEXV3281710",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/02fea2b1d417.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 29732.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Hybrid SE AWD",
+      "vin": "JTDBDMHEXV3042606",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/50893c057735.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla Hybrid",
+      "condition": "new",
+      "price": 34439.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Hybrid LE AWD",
+      "vin": "JTDBDMHE0V3042937",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5e13b98b6443.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla Hybrid",
+      "condition": "new",
+      "price": 33134.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Hybrid LE AWD",
+      "vin": "JTDBDMHE7V3042966",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/691901c4c596.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla Hybrid",
+      "condition": "new",
+      "price": 33134.0,
       "price_currency": "CAD"
     },
     {
@@ -2764,17 +3094,6 @@
       "model": "Corolla",
       "condition": "new",
       "price": 35574.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Corolla LE CVT",
-      "vin": "5YFB4MDE4VP523075",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/bec0004f6b70.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "new",
-      "price": 28592.0,
       "price_currency": "CAD"
     },
     {
@@ -2797,17 +3116,6 @@
       "model": "Corolla",
       "condition": "new",
       "price": 30980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Corolla LE CVT",
-      "vin": "5YFB4MDE3VP528154",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/27a38819c30e.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "new",
-      "price": 28592.0,
       "price_currency": "CAD"
     },
     {
@@ -2855,6 +3163,94 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Toyota Corolla LE UPGRADE",
+      "vin": "5YFB4MDE0VPV70S0S",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/dfe33ecf71c4.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 30980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla LE CVT",
+      "vin": "5YFB4MDE4VP538708",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7a4e6b9d954b.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 28764.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla LE CVT",
+      "vin": "5YFB4MDE0VPV70570",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/581038f9f8d9.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 29754.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla LE UPGRADE",
+      "vin": "5YFB4MDE0VPV70569",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ba07e754facc.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 31970.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla L CVT",
+      "vin": "5YFB4MDE0VPV70568",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/675e1a4f33eb.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 28574.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla LE CVT",
+      "vin": "5YFB4MDE0VPV70572",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4ede8d4125e5.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 29754.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla SE CVT",
+      "vin": "5YFB4MBE0VPV70565",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/704a5f4e165c.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 31409.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla LE CVT",
+      "vin": "5YFB4MDE0VPV70571",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ac569ca86902.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 29754.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Toyota GR86 PREMIUM MT,PREMIUM PAINT",
       "vin": "JF1ZNBE19V9751533",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5f592fb78b81.html",
@@ -2866,36 +3262,91 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota Land Cruiser PREMIUM PACKAGE",
-      "vin": "JTEABFAJ6VK085328",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c25ca89a5cd6.html",
+      "name": "2027 Toyota Land Cruiser PREMIUM PACKAGE,PREMIUM PAINT",
+      "vin": "JTEABFAJ8VK091258",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/86531668ea37.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Land Cruiser",
       "condition": "new",
-      "price": 92475.0,
+      "price": 91875.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Toyota Land Cruiser PREMIUM PACKAGE",
-      "vin": "JTEABFAJ0VKV70483",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4a1b62de1a83.html",
+      "vin": "JTEABFAJ0VKV70627",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/aaf8609debe7.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Land Cruiser",
       "condition": "new",
-      "price": 92475.0,
+      "price": 89887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiser 1958",
+      "vin": "JTEABFAJ0VKV70567",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/826e52fbf038.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "condition": "new",
+      "price": 74722.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiser ,PREMIUM PAINT",
+      "vin": "JTEABFAJ0VKV70628",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2af03c5fbef6.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "condition": "new",
+      "price": 83902.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiser PREMIUM PACKAGE,PREMIUM PAINT",
+      "vin": "JTEABFAJ0VKV70625",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0847775b6320.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "condition": "new",
+      "price": 90237.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiser PREMIUM PACKAGE,PREMIUM PAINT",
+      "vin": "JTEABFAJ0VKV70626",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b65905c97358.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "condition": "new",
+      "price": 90237.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiser 1958",
+      "vin": "JTEABFAJ0VKV70566",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/7983255bcbaa.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "condition": "new",
+      "price": 74722.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Toyota Land Cruiser PREMIUM PACKAGE",
-      "vin": "JTEABFAJ0VKV70484",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/8da9873bca62.html",
+      "vin": "JTEABFAJ0VK092579",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/d660302a30b0.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Land Cruiser",
       "condition": "new",
-      "price": 92475.0,
+      "price": 91485.0,
       "price_currency": "CAD"
     },
     {
@@ -2988,8 +3439,8 @@
     },
     {
       "name": "2027 Toyota Prius Plug-In Hybrid SE",
-      "vin": "JTDACACU4V3085530",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/23a6fceaee8a.html",
+      "vin": "JTDACACU4V3085382",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/6e99111586d5.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Prius Prime",
@@ -3001,17 +3452,6 @@
       "name": "2027 Toyota Prius Plug-In Hybrid SE",
       "vin": "JTDACACU1V3085176",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/e503fb801fd2.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "new",
-      "price": 40840.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Prius Plug-In Hybrid SE",
-      "vin": "JTDACACU5V3085536",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/263d619eb377.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Prius Prime",
@@ -3078,17 +3518,6 @@
       "name": "2027 Toyota Prius Plug-In Hybrid SE",
       "vin": "JTDACACU1V3085761",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b104b7619464.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "new",
-      "price": 42180.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Prius Plug-In Hybrid SE",
-      "vin": "JTDACACU6V3086484",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/07b0db2654ef.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Prius Prime",
@@ -3170,7 +3599,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 43072.0,
+      "price": 40840.0,
       "price_currency": "CAD"
     },
     {
@@ -3181,7 +3610,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 43072.0,
+      "price": 40840.0,
       "price_currency": "CAD"
     },
     {
@@ -3192,7 +3621,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 43072.0,
+      "price": 40840.0,
       "price_currency": "CAD"
     },
     {
@@ -3203,7 +3632,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 43072.0,
+      "price": 40840.0,
       "price_currency": "CAD"
     },
     {
@@ -3214,7 +3643,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 43072.0,
+      "price": 40840.0,
       "price_currency": "CAD"
     },
     {
@@ -3225,7 +3654,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 43072.0,
+      "price": 40840.0,
       "price_currency": "CAD"
     },
     {
@@ -3236,7 +3665,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 47752.0,
+      "price": 45520.0,
       "price_currency": "CAD"
     },
     {
@@ -3394,17 +3823,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota Prius Plug-In Hybrid XSE PREMI",
-      "vin": "JTDACACU2V3088412",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4514dfdee080.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "new",
-      "price": 49910.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Toyota Prius Plug-In Hybrid SE",
       "vin": "JTDACACUXV3088366",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/17af387668aa.html",
@@ -3493,17 +3911,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota Prius Plug-In Hybrid XSE",
-      "vin": "JTDACACU1V3088630",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/abc6388cdcc4.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "new",
-      "price": 48392.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Toyota Prius Plug-In Hybrid XSE PREMI",
       "vin": "JTDACACU4V3089156",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/ded976327124.html",
@@ -3512,17 +3919,6 @@
       "model": "Prius Prime",
       "condition": "new",
       "price": 51152.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Prius Plug-In Hybrid XSE",
-      "vin": "JTDACACU9V3088617",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/b98ffea03c90.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "new",
-      "price": 47752.0,
       "price_currency": "CAD"
     },
     {
@@ -3540,17 +3936,6 @@
       "name": "2027 Toyota Prius Plug-In Hybrid SE",
       "vin": "JTDACACU0V3089414",
       "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4d813efc13e5.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "new",
-      "price": 43072.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota Prius Plug-In Hybrid SE",
-      "vin": "JTDACACU8V3089418",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/28ce130b8cd9.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Prius Prime",
@@ -3702,14 +4087,256 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Toyota Prius Plug-In Hybrid SE",
+      "vin": "JTDACACU6V3090986",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/8c5cfec31601.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new",
+      "price": 43072.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-In Hybrid SE",
+      "vin": "JTDACACUXV3090991",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2acc83830677.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new",
+      "price": 43072.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-In Hybrid SE",
+      "vin": "JTDACACU6V3090941",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/6952430446d4.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new",
+      "price": 43072.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-In Hybrid SE",
+      "vin": "JTDACACU0V3V70412",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c7003e8cbdc0.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new",
+      "price": 44412.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius LIMITED AWD,PREMIUM PAINT",
+      "vin": "JTDADABU3V3037435",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/82ae221a083e.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius",
+      "condition": "new",
+      "price": 47042.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius XLE AWD,PREMIUM PAINT",
+      "vin": "JTDADABU0V3040986",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2cacb9a41308.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius",
+      "condition": "new",
+      "price": 41342.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Sienna LE AWD",
+      "vin": "00000000001790724",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/89bc3ac49c18.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 59952.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Sienna LE AWD,PREMIUM PAINT",
+      "vin": "00000000001790605",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/00bb4c776a65.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 60302.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Sienna XLE FWD,PREMIUM PAINT",
+      "vin": "00000000001769971",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/619e00030316.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 60037.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
+      "vin": "3TYLC5LN8VT087549",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/a34519566ebe.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 69954.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma Double Cab SR5",
+      "vin": "3TYLB5JN4VTV70470",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f11675ce78bc.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 52737.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
+      "vin": "3TYLC5LN2VTV70478",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/f9ff92e786bf.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 69954.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma Double Cab TRD SPORT PREMIUM",
+      "vin": "3TYLB5JN1VT170598",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/0897b05d5ea9.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 63573.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma Double Cab TRD OFF-ROAD PREMIUM",
+      "vin": "3TYLB5JN5VT169759",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/d6f2d0f7cfb9.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 64821.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma Double Cab TRD SPORT PREMIUM,PREMIUM PAINT",
+      "vin": "3TYLB5JN4VT168439",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/c71ee61cece3.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 63923.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma Double Cab SR5+",
+      "vin": "3TYLB5JN5VTV70468",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/2224076ae8c2.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 55757.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma Double Cab SR5+",
+      "vin": "3TYLB5JN5VTV70471",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/4c921dc56d01.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 55757.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma SR5+",
+      "vin": "3TYLBSJN5VTV70467",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/d5a96ba9043d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 55757.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Toyota Tundra LIMITED,PREMIUM PAINT",
-      "vin": "00000000001754S51",
-      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/fe043d64bd0b.html",
+      "vin": "5TFWA5DB4VX471941",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/5aea24a41b2d.html",
       "year": 2027,
       "make": "Toyota",
       "model": "Tundra",
       "condition": "new",
       "price": 78487.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tundra LIMITED,PREMIUM PAINT",
+      "vin": "5TFWA5DBXVX471684",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/26d080777eba.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "new",
+      "price": 78487.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tundra LIMITED",
+      "vin": "5TFWA5DB7VX471349",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/6d5f8cbbdb8e.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "new",
+      "price": 78137.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tundra SR5",
+      "vin": "5TFLA5DA9VX475204",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/3f6b0fdcea17.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "new",
+      "price": 67977.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tundra TRD PRO HYBRID",
+      "vin": "5TFPC5DB4VX158435",
+      "url": "https://willyml1979-dotcom.github.io/destination-toyota-burnaby-mirror/new/1ae81c34e329.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "new",
+      "price": 97605.0,
       "price_currency": "CAD"
     }
   ]
